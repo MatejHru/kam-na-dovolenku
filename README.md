@@ -2,6 +2,10 @@
 
 A Slovak-language trip planner built with Laravel, Blade and SQLite. Filter destinations by month, activity and flight time from Vienna, then compare two destinations side by side. Each destination includes monthly climate averages. A separate page summarizes search activity.
 
+## Destination comparison
+
+![Barcelona and Dubai compared side by side for a July trip](docs/screenshots/comparison.jpg)
+
 ## Run locally
 
 ```sh

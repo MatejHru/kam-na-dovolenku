@@ -1,0 +1,21 @@
+name: review-travel
+
+services:
+  app:
+    build: .
+    environment:
+      APP_ENV: local
+      APP_DEBUG: "false"
+      APP_URL: "http://localhost:${TRAVEL_PORT:-8102}"
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /var/lib/travel/database.sqlite
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+      OPENWEATHERMAP_API_KEY: ${OPENWEATHERMAP_API_KEY:-}
+    ports:
+      - "127.0.0.1:${TRAVEL_PORT:-8102}:8000"
+    volumes:
+      - travel-data:/var/lib/travel
+
+volumes:
+  travel-data:
